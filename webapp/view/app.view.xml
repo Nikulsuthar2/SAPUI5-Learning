@@ -1,0 +1,17 @@
+<mvc:View 
+    controllerName="a01-hello-world.controller.App"
+    xmlns="sap.m" 
+    xmlns:mvc="sap.ui.core.mvc" >
+    <Shell>
+    <App class="myAppDemoWT">
+      <pages>
+         <Page title="{i18n>homePageTitle}">
+            <content>
+               <mvc:XMLView viewName="a01-hello-world.view.HelloPanel"></mvc:XMLView>
+               <mvc:XMLView viewName="a01-hello-world.view.InvoiceList"></mvc:XMLView>
+            </content>
+         </Page>
+      </pages>
+   </App>
+   </Shell>
+</mvc:View>
